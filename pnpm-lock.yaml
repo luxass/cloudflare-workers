@@ -234,8 +234,8 @@ catalogs:
       specifier: 2.35.1
       version: 2.35.1
     hono:
-      specifier: 4.13.17
-      version: 4.13.17
+      specifier: 5.0.2
+      version: 5.0.2
     workers-ai-provider:
       specifier: 4.0.0
       version: 4.0.0
@@ -276,10 +276,10 @@ importers:
         version: link:../../packages/helpers
       evlog:
         specifier: catalog:prod
-        version: 2.35.1(ai@7.0.165(zod@4.6.7))(hono@4.13.17)(vite@8.3.7(@types/node@26.2.0)(esbuild@0.28.2)(yaml@2.9.0))
+        version: 2.35.1(ai@7.0.165(zod@4.6.7))(hono@5.0.2)(vite@8.3.7(@types/node@26.2.0)(esbuild@0.28.2)(yaml@2.9.0))
       hono:
         specifier: catalog:prod
-        version: 4.13.17
+        version: 5.0.2
     devDependencies:
       '@cloudflare/vite-plugin':
         specifier: catalog:dev
@@ -313,13 +313,13 @@ importers:
         version: 2.4.1
       evlog:
         specifier: catalog:prod
-        version: 2.35.1(ai@7.0.165(zod@4.6.7))(hono@4.13.17)(vite@8.3.7(@types/node@26.2.0)(esbuild@0.28.2)(yaml@2.9.0))
+        version: 2.35.1(ai@7.0.165(zod@4.6.7))(hono@5.0.2)(vite@8.3.7(@types/node@26.2.0)(esbuild@0.28.2)(yaml@2.9.0))
       hono:
         specifier: catalog:prod
-        version: 4.13.17
+        version: 5.0.2
       hono-jsx-to-react:
         specifier: catalog:image
-        version: 0.2.1(hono@4.13.17)
+        version: 0.2.1(hono@5.0.2)
       satori:
         specifier: catalog:image
         version: 0.32.0
@@ -356,10 +356,10 @@ importers:
         version: 7.0.165(zod@4.6.7)
       evlog:
         specifier: catalog:prod
-        version: 2.35.1(ai@7.0.165(zod@4.6.7))(hono@4.13.17)(vite@8.3.7(@types/node@26.2.0)(esbuild@0.28.2)(yaml@2.9.0))
+        version: 2.35.1(ai@7.0.165(zod@4.6.7))(hono@5.0.2)(vite@8.3.7(@types/node@26.2.0)(esbuild@0.28.2)(yaml@2.9.0))
       hono:
         specifier: catalog:prod
-        version: 4.13.17
+        version: 5.0.2
       workers-ai-provider:
         specifier: catalog:prod
         version: 4.0.0(@ai-sdk/provider@4.0.37)(ai@7.0.165(zod@4.6.7))
@@ -390,7 +390,7 @@ importers:
     dependencies:
       '@hono/zod-openapi':
         specifier: catalog:prod
-        version: 1.6.3(hono@4.13.17)(zod@4.6.7)
+        version: 1.6.3(hono@5.0.2)(zod@4.6.7)
       '@octokit/core':
         specifier: catalog:prod
         version: 7.0.8
@@ -399,10 +399,10 @@ importers:
         version: 16.0.0(@octokit/core@7.0.8)
       '@scalar/hono-api-reference':
         specifier: catalog:prod
-        version: 0.12.18(hono@4.13.17)
+        version: 0.12.18(hono@5.0.2)
       hono:
         specifier: catalog:prod
-        version: 4.13.17
+        version: 5.0.2
       zod:
         specifier: catalog:prod
         version: 4.6.7
@@ -1721,9 +1721,9 @@ packages:
     peerDependencies:
       hono: '>=4'
 
-  hono@4.13.17:
-    resolution: {integrity: sha512-vZIcbkvjOR5hHRWERbGkr8fGfF0GGM1ooYkuH448iO3b2AdVEr3AXZSw4Z3Kn+1L5z0CVoVeyV29VGYmFh05kQ==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.2:
+    resolution: {integrity: sha512-vaAqPgcBs82Oe037YZbFX8gzufCZ6iUQWuRRbAdOI1Gw2CWXaJ0Ytdi0BAFyiKfMn6t7HimkOWtpldE9ne547w==}
+    engines: {node: '>=22.12.0'}
 
   json-schema@0.4.0:
     resolution: {integrity: sha512-es94M3nTIfsEPisRafak+HDLfHXnKBhV3vU5eqPcS3flIWqcxJWgXHXiey3YrpaNsanY5ei1VoYEbOzijuq9BA==}
@@ -2344,17 +2344,17 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/zod-openapi@1.6.3(hono@4.13.17)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.3(hono@5.0.2)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.1(hono@4.13.17)(zod@4.6.7)
-      hono: 4.13.17
+      '@hono/zod-validator': 0.9.1(hono@5.0.2)(zod@4.6.7)
+      hono: 5.0.2
       openapi3-ts: 4.6.1
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.1(hono@4.13.17)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@5.0.2)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.17
+      hono: 5.0.2
       zod: 4.6.7
 
   '@img/colour@1.1.0': {}
@@ -2745,10 +2745,10 @@ snapshots:
 
   '@scalar/helpers@0.17.0': {}
 
-  '@scalar/hono-api-reference@0.12.18(hono@4.13.17)':
+  '@scalar/hono-api-reference@0.12.18(hono@5.0.2)':
     dependencies:
       '@scalar/client-side-rendering': 0.4.17
-      hono: 4.13.17
+      hono: 5.0.2
 
   '@scalar/schemas@0.16.1':
     dependencies:
@@ -2986,10 +2986,10 @@ snapshots:
 
   eventsource-parser@3.1.1: {}
 
-  evlog@2.35.1(ai@7.0.165(zod@4.6.7))(hono@4.13.17)(vite@8.3.7(@types/node@26.2.0)(esbuild@0.28.2)(yaml@2.9.0)):
+  evlog@2.35.1(ai@7.0.165(zod@4.6.7))(hono@5.0.2)(vite@8.3.7(@types/node@26.2.0)(esbuild@0.28.2)(yaml@2.9.0)):
     optionalDependencies:
       ai: 7.0.165(zod@4.6.7)
-      hono: 4.13.17
+      hono: 5.0.2
       vite: 8.3.7(@types/node@26.2.0)(esbuild@0.28.2)(yaml@2.9.0)
 
   expect-type@1.4.0: {}
@@ -3005,11 +3005,11 @@ snapshots:
 
   hex-rgb@4.3.0: {}
 
-  hono-jsx-to-react@0.2.1(hono@4.13.17):
+  hono-jsx-to-react@0.2.1(hono@5.0.2):
     dependencies:
-      hono: 4.13.17
+      hono: 5.0.2
 
-  hono@4.13.17: {}
+  hono@5.0.2: {}
 
   json-schema@0.4.0: {}
 
